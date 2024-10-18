@@ -8,9 +8,9 @@ Most of the codes are to produced the following plots :
 They are customed codes using already available packages, and were shared to facilitate replicability and display one possible application.
 However, they do not add anything new.
 
+***
 **1) Rideogram**
 
-**--------------**
 
 Codes are numbered according to the order they should be ran.
 They have explicit names.
@@ -45,22 +45,17 @@ R code to plot the Rideogram for the whole genome (all contigs)
 
 R code to plot the karyotype with different elements on it using bedfiles.
 
-
+***
 **2) dS**
-
-**--------------**
 
 
 **./pipeline**
 
-**---------------**
 
 Contains a standalone pipeline to run the dS calculation, see the Readme.txt within this folder
 
 
 **./plot**
-
-**--------**
 
 **- 0.make_file_for_plotting.R**
 
@@ -79,9 +74,8 @@ Same but with boxplot of the dS per stratum
 
 Makes the dS plot but along the current order instead of the ancestral order.
 
+***
 **3) circos**
-
-**-------------**
 
 **- 0.make_synteny_file_keep_one_copie.py**
 
@@ -99,15 +93,13 @@ Using the circlize package, makes a custom circos plot with as input the file pr
 
 Same codes but specifically for comparing both mating types in the same species
 
+***
 **4) changepoint**
-
-**---------------**
 
 R code that produces the changepoint for the dS to confirm the existence of new strata.
 
+***
 **5) TP**
-
-**------**
 
 **-0.pipeline.sh**
 
@@ -135,9 +127,8 @@ This code is not reusable for other species tree topology, it was shared as an e
 
 R code to plot the proportions of each category of trees in each stratum
 
+***
 **6) telomeres**
-
-**--------------**
 
 **-detect_motif-M-sup-1065.py**
 
@@ -147,9 +138,8 @@ python code to detect the specific motif for telomeres within each genome
 
 makes a plot with the occurrences of the motifs along the genome
 
-**5) TE**
-
-**-----**
+***
+**7) TE**
 
 **-MycroODianthusTE_V3.R**
 
